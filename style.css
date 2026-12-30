@@ -106,6 +106,23 @@ transform:translateY(-3px);
 
 
 }
+.secondary-btn {
+    background-color: transparent;
+    color: #7a2440;
+    border: 1.5px solid #7a2440;
+}
+
+.secondary-btn:hover {
+    background-color: #7a2440;
+    color: white;
+}
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
 .hero-image {
     flex: 0 0 320px;
     position: relative;
@@ -1029,4 +1046,19 @@ grid-template-columns: repeat(2, 1fr);
         left: 80%;
         transform: translateX(-50%);
     }
+}
+.language-toggle {
+    background-color: transparent;
+    color: #7a2440;
+    border: 1px solid #7a2440;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.language-toggle:hover {
+    background-color: #7a2440;
+    color: white;
 }
