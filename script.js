@@ -142,7 +142,7 @@ studyRole: "Mobile Application Development.",
 
 trainingCategory: "Web Development",
 trainingTitle: "Training Center Website & System",
-trainingDescription: "A web-based solution developed for a training center to present its services and support its administrative operations.",
+trainingDescription: "Participated in a team project focused on diabetic retinopathy classification, contributing to data preprocessing.",
 trainingRole: "Website Development and System Implementation.",
 journeyHeading: "My Journey",
 journeyDescription: "My learning path and professional growth.",
@@ -155,8 +155,7 @@ graduationLabel: "Graduation Project",
 graduationDescription: "Developed a mobile application using Flutter, integrated with a Machine Learning model through Python and Flask.",
 
 trainingLabel: "Training Project",
-trainingDescription: "Participated in a team project focused on diabetic retinopathy classification, contributing to data preprocessing.",
-
+journeyTrainingDescription: "A web-based solution developed for a training center to present its services and support its administrative operations.",
 presentLabel: "Present",
 growthTitle: "Continuous Growth",
 growthDescription: "Expanding my skills through personal projects, exploring new technologies, and building meaningful software solutions.",
@@ -189,7 +188,8 @@ imageLabel: "CREATIVE DEVELOPER",
 
     ar: {
         home: "الرئيسية",
-        about: "من أنا",
+             about: "عني",
+
         skills: "مهاراتي",
         projects: "مشاريعي",
         contact: "تواصل معي",
@@ -203,8 +203,7 @@ imageLabel: "CREATIVE DEVELOPER",
         lastName: "ديهوم",
 
         aboutLabel: "تعرّف عليّ",
-        aboutHeading: "من",
-        meHeading: "أنا",
+      
         aboutDescription: "أنا خريجة هندسة البرمجيات، شغوفة ببناء حلول رقمية ذات قيمة. أستمتع باستكشاف تطوير البرمجيات وتطبيقات الهاتف والذكاء الاصطناعي، وتحويل الأفكار إلى تجارب عملية من خلال البرمجة.",
 
         highlight1Title: "هندسة البرمجيات",
@@ -243,7 +242,8 @@ studyRole: "تطوير تطبيق الهاتف المحمول.",
 
 trainingCategory: "تطوير الويب",
 trainingTitle: "موقع ونظام مركز تدريب",
-trainingDescription: "حل إلكتروني لمركز تدريب، يهدف إلى عرض خدماته ودعم عملياته الإدارية.",
+journeyTrainingDescription: "حل إلكتروني لمركز تدريب، يهدف إلى عرض خدماته ودعم عملياته الإدارية.",
+
 trainingRole: "تطوير الموقع وتنفيذ النظام.",
 journeyHeading: "رحلتي",
 journeyDescription: "مسيرتي التعليمية وتطوري المهني.",
@@ -256,8 +256,7 @@ graduationLabel: "مشروع التخرج",
 graduationDescription: "طورت تطبيقاً للهواتف المحمولة باستخدام Flutter، وربطته بنموذج تعلم آلي باستخدام Python وFlask.",
 
 trainingLabel: "مشروع تدريبي",
-trainingDescription: "شاركت في مشروع جماعي يركز على تصنيف اعتلال الشبكية السكري، وساهمت في معالجة البيانات.",
-
+trainingDescription: "  مشروع يعتمد على الذكاء الاصطناعي لتحليل صور شبكية العين وتصنيف اعتلال الشبكية السكري إلى أربع درجات حسب شدة ",
 presentLabel: "حالياً",
 growthTitle: "التطور المستمر",
 growthDescription: "أعمل على تطوير مهاراتي من خلال المشاريع الشخصية، واستكشاف تقنيات جديدة، وبناء حلول برمجية ذات قيمة.",
